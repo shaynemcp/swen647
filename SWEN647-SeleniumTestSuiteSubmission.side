@@ -1,0 +1,1055 @@
+{
+  "id": "cec6c6d5-50f0-4004-9934-5085e81a7a20",
+  "version": "2.0",
+  "name": "ShirtPricerEx2 - Selenium Automation",
+  "url": "http://localhost:8080",
+  "tests": [
+    {
+      "id": "d12f5023-e2fe-4fcc-bb45-a4ea99c3add5",
+      "name": "TC 4.2.1 - Basic Shirt - No Collar, Short Sleeves, US Dollars",
+      "commands": [
+        {
+          "id": "0c27d852-b5a6-434e-b5e0-d76f55429045",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d882c95a-8590-4d3a-9cfe-5bdc32a0e462",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "15a45bb8-a184-4458-ad29-e436c03d4e16",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "a55d6a20-b251-4afb-9ae5-9b05269a6806",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "43668f86-2a8c-4e39-8b0d-30174dbd5c5b",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "0391df92-37ac-487f-8b08-1df09cbf672b",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 85.67999999999999 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "3edef8e9-66c8-4c50-bd67-eca86b435b31",
+      "name": "TC 4.2.2 - Shirt with Collar - No Long Sleeves, US Dollars",
+      "commands": [
+        {
+          "id": "5eb85590-39a1-4dfb-a8f7-538bcbadfc95",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "eb4120b5-9f9e-499c-811f-a28935016b89",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "0494d126-1d49-47bd-877c-126f29afec89",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "976bbc63-f6b3-4ba8-8248-e4190eb12ee3",
+          "comment": "",
+          "command": "click",
+          "target": "id=collar",
+          "targets": [
+            [
+              "id=collar",
+              "id"
+            ],
+            [
+              "name=collar",
+              "name"
+            ],
+            [
+              "css=#collar",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "74636278-01e3-489d-8080-45100245559a",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "0896f0f6-7c73-4a10-89bc-bb35e4777c4f",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "7dea1bf6-a9d3-40eb-933e-c5faed3562a1",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 87.67999999999999 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "dc56d488-be23-43ce-a474-29c16dca64d3",
+      "name": "TC 4.2.3 - Shirt with Long Sleeves - No Collar, US Dollars",
+      "commands": [
+        {
+          "id": "a954d085-63ef-42b4-b66a-c86aa28b0555",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d44639b1-6d27-433e-b9f4-e6c458aa0a38",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "a7789ada-8727-4eb2-a2c9-1d86d30442d8",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "7dff15ac-caec-4544-a622-8b0e9fbb09f3",
+          "comment": "",
+          "command": "click",
+          "target": "id=sleeve",
+          "targets": [
+            [
+              "id=sleeve",
+              "id"
+            ],
+            [
+              "name=sleeve",
+              "name"
+            ],
+            [
+              "css=#sleeve",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "a20ae095-9171-4fb5-b48f-c7c0b5840ccb",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "0c78eaea-2095-4c1c-b7c9-52ec47964067",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "8523317d-554a-4b81-b2ef-ade70057fbdc",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 90.67999999999999 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "f287ebb2-2e25-4b92-bf70-d765362ecf96",
+      "name": "TC 4.2.4 - Premium Shirt - Collar and Long Sleeves, US Dollars",
+      "commands": [
+        {
+          "id": "c68cf8e3-fdc2-4984-a98c-bc894ff5107c",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1835f983-6117-4fbb-86f4-cb2f4b8f6dda",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "9d9d79d2-7f85-4a97-a294-985f8c529cfd",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "e7182e50-e7ea-4a3d-889c-3270f64636c8",
+          "comment": "",
+          "command": "click",
+          "target": "id=collar",
+          "targets": [
+            [
+              "id=collar",
+              "id"
+            ],
+            [
+              "name=collar",
+              "name"
+            ],
+            [
+              "css=#collar",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "2016a05a-8b44-4104-a80c-70569417c03f",
+          "comment": "",
+          "command": "click",
+          "target": "id=sleeve",
+          "targets": [
+            [
+              "id=sleeve",
+              "id"
+            ],
+            [
+              "name=sleeve",
+              "name"
+            ],
+            [
+              "css=#sleeve",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d523663b-5327-4df3-b8f8-faa94e9d0e13",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "ba245b5f-6e7a-4ced-bc45-986e463cff34",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "b0510d5e-0cc1-4cee-a9a1-b47b22d39526",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 92.67999999999999 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "e7ac42d4-cf5a-48f9-8fa3-3cc6d85e3863",
+      "name": "TC 4.2.5 - Basic Shirt - No Collar, Short Sleeves, Euros",
+      "commands": [
+        {
+          "id": "6a2bd8e7-1d02-4855-8307-72c80298aa62",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "946616fc-5100-463e-9529-f2039bcba2e4",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "ce3584dd-8274-4546-b3b2-c467ed01c4f6",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "9c5bc487-2e2b-4569-b7ba-b33b6fb464df",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=Euro"
+        },
+        {
+          "id": "16da3b3e-b7dc-4664-a3a2-df304bfc51a0",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "3866ec8f-9f18-419b-a704-cc8ae1244489",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 75.3984 Euro"
+        }
+      ]
+    },
+    {
+      "id": "de8778c2-479b-4ee9-85a6-bf7d4dd6d0d2",
+      "name": "TC 4.2.6 - Shirt with Collar - No Long Sleeves, Euros",
+      "commands": [
+        {
+          "id": "9abdb888-095b-4c09-a788-08c7de840dd2",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7b242680-5cbc-4dc7-aa04-55860e9af377",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "31ebe535-f2be-4a88-8ca0-d0db54729cf2",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "69814a80-0685-4ccb-bfc4-b92fce047062",
+          "comment": "",
+          "command": "click",
+          "target": "id=collar",
+          "targets": [
+            [
+              "id=collar",
+              "id"
+            ],
+            [
+              "name=collar",
+              "name"
+            ],
+            [
+              "css=#collar",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "6ac8bdb2-7ce4-4f5e-9631-14b356045eef",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=Euro"
+        },
+        {
+          "id": "17fe176c-86d7-435a-bbe0-6839edc969d2",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "58737c2f-7647-4c32-b114-b5eae7f88290",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 77.1584 Euro"
+        }
+      ]
+    },
+    {
+      "id": "22a6cb65-56bf-4bb6-81bf-dd4e38a45cd7",
+      "name": "TC 4.2.7 - Shirt with Long Sleeves - No Collar, Euros",
+      "commands": [
+        {
+          "id": "aaf62c4d-7634-4313-87fa-cfb3b81b6166",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "bd9dd99b-a18d-42b5-8e28-3ddc2a1ce0c4",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "9b8ccfbe-9a21-4c61-97fb-9f9b54830d47",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "becb1dd7-a7a0-4791-85b8-884b414e6618",
+          "comment": "",
+          "command": "click",
+          "target": "id=sleeve",
+          "targets": [
+            [
+              "id=sleeve",
+              "id"
+            ],
+            [
+              "name=sleeve",
+              "name"
+            ],
+            [
+              "css=#sleeve",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "cfa62455-84a9-44ad-a40a-0af8a41f2267",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=Euro"
+        },
+        {
+          "id": "f7308472-cfda-4d41-aa41-b227495a3042",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "005b5e71-be41-414a-b987-30d5bbaf5cfb",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 79.7984 Euro"
+        }
+      ]
+    },
+    {
+      "id": "07d57238-855e-42b5-8f65-43fb98d85633",
+      "name": "TC 4.2.8 - Premium Shirt - Collar and Long Sleeves, Euros",
+      "commands": [
+        {
+          "id": "04fa2a15-934a-4b1f-9130-668c35c65cf5",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "241e3d7f-4240-45d6-b2b0-fddaf458dea3",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "fc7b9767-42d8-4244-9cc5-6a4de21a3629",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "2e636ed9-4d7e-47f3-9e32-e09afb71e1d6",
+          "comment": "",
+          "command": "click",
+          "target": "id=collar",
+          "targets": [
+            [
+              "id=collar",
+              "id"
+            ],
+            [
+              "name=collar",
+              "name"
+            ],
+            [
+              "css=#collar",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "cfb8299f-4f3d-41c2-8060-e7d58c450ab7",
+          "comment": "",
+          "command": "click",
+          "target": "id=sleeve",
+          "targets": [
+            [
+              "id=sleeve",
+              "id"
+            ],
+            [
+              "name=sleeve",
+              "name"
+            ],
+            [
+              "css=#sleeve",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "749b793a-cc25-4db5-9ba3-e6b05c595802",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=Euro"
+        },
+        {
+          "id": "27e8b075-b61f-49c1-900c-9eb018c63eed",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d01d679d-317f-44cc-86aa-753722002b2f",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 81.55839999999999 Euro"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "32b4aaee-32d3-4844-99c9-500b140b2e25",
+      "name": "ShirtPricerEx2 Function Test Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "d12f5023-e2fe-4fcc-bb45-a4ea99c3add5",
+        "3edef8e9-66c8-4c50-bd67-eca86b435b31",
+        "dc56d488-be23-43ce-a474-29c16dca64d3",
+        "f287ebb2-2e25-4b92-bf70-d765362ecf96",
+        "e7ac42d4-cf5a-48f9-8fa3-3cc6d85e3863",
+        "de8778c2-479b-4ee9-85a6-bf7d4dd6d0d2",
+        "22a6cb65-56bf-4bb6-81bf-dd4e38a45cd7",
+        "07d57238-855e-42b5-8f65-43fb98d85633"
+      ]
+    }
+  ],
+  "urls": [
+    "http://localhost:8080/"
+  ],
+  "plugins": []
+}
