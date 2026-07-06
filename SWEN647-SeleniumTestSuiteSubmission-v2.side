@@ -1,0 +1,2252 @@
+{
+  "id": "cec6c6d5-50f0-4004-9934-5085e81a7a20",
+  "version": "2.0",
+  "name": "ShirtPricerEx2 - Selenium Automation",
+  "url": "http://localhost:8080",
+  "tests": [
+    {
+      "id": "d12f5023-e2fe-4fcc-bb45-a4ea99c3add5",
+      "name": "TC 4.2.1 - Basic Shirt - No Collar, Short Sleeves, US Dollars",
+      "commands": [
+        {
+          "id": "0c27d852-b5a6-434e-b5e0-d76f55429045",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d882c95a-8590-4d3a-9cfe-5bdc32a0e462",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "15a45bb8-a184-4458-ad29-e436c03d4e16",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "a55d6a20-b251-4afb-9ae5-9b05269a6806",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "43668f86-2a8c-4e39-8b0d-30174dbd5c5b",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "0391df92-37ac-487f-8b08-1df09cbf672b",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 85.67999999999999 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "3edef8e9-66c8-4c50-bd67-eca86b435b31",
+      "name": "TC 4.2.2 - Shirt with Collar - No Long Sleeves, US Dollars",
+      "commands": [
+        {
+          "id": "5eb85590-39a1-4dfb-a8f7-538bcbadfc95",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "eb4120b5-9f9e-499c-811f-a28935016b89",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "0494d126-1d49-47bd-877c-126f29afec89",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "976bbc63-f6b3-4ba8-8248-e4190eb12ee3",
+          "comment": "",
+          "command": "click",
+          "target": "id=collar",
+          "targets": [
+            [
+              "id=collar",
+              "id"
+            ],
+            [
+              "name=collar",
+              "name"
+            ],
+            [
+              "css=#collar",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "74636278-01e3-489d-8080-45100245559a",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "0896f0f6-7c73-4a10-89bc-bb35e4777c4f",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "7dea1bf6-a9d3-40eb-933e-c5faed3562a1",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 87.67999999999999 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "dc56d488-be23-43ce-a474-29c16dca64d3",
+      "name": "TC 4.2.3 - Shirt with Long Sleeves - No Collar, US Dollars",
+      "commands": [
+        {
+          "id": "a954d085-63ef-42b4-b66a-c86aa28b0555",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d44639b1-6d27-433e-b9f4-e6c458aa0a38",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "a7789ada-8727-4eb2-a2c9-1d86d30442d8",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "7dff15ac-caec-4544-a622-8b0e9fbb09f3",
+          "comment": "",
+          "command": "click",
+          "target": "id=sleeve",
+          "targets": [
+            [
+              "id=sleeve",
+              "id"
+            ],
+            [
+              "name=sleeve",
+              "name"
+            ],
+            [
+              "css=#sleeve",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "a20ae095-9171-4fb5-b48f-c7c0b5840ccb",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "0c78eaea-2095-4c1c-b7c9-52ec47964067",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "8523317d-554a-4b81-b2ef-ade70057fbdc",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 90.67999999999999 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "f287ebb2-2e25-4b92-bf70-d765362ecf96",
+      "name": "TC 4.2.4 - Premium Shirt - Collar and Long Sleeves, US Dollars",
+      "commands": [
+        {
+          "id": "c68cf8e3-fdc2-4984-a98c-bc894ff5107c",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1835f983-6117-4fbb-86f4-cb2f4b8f6dda",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "9d9d79d2-7f85-4a97-a294-985f8c529cfd",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "e7182e50-e7ea-4a3d-889c-3270f64636c8",
+          "comment": "",
+          "command": "click",
+          "target": "id=collar",
+          "targets": [
+            [
+              "id=collar",
+              "id"
+            ],
+            [
+              "name=collar",
+              "name"
+            ],
+            [
+              "css=#collar",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "2016a05a-8b44-4104-a80c-70569417c03f",
+          "comment": "",
+          "command": "click",
+          "target": "id=sleeve",
+          "targets": [
+            [
+              "id=sleeve",
+              "id"
+            ],
+            [
+              "name=sleeve",
+              "name"
+            ],
+            [
+              "css=#sleeve",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d523663b-5327-4df3-b8f8-faa94e9d0e13",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "ba245b5f-6e7a-4ced-bc45-986e463cff34",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "b0510d5e-0cc1-4cee-a9a1-b47b22d39526",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 92.67999999999999 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "e7ac42d4-cf5a-48f9-8fa3-3cc6d85e3863",
+      "name": "TC 4.2.5 - Basic Shirt - No Collar, Short Sleeves, Euros",
+      "commands": [
+        {
+          "id": "6a2bd8e7-1d02-4855-8307-72c80298aa62",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "946616fc-5100-463e-9529-f2039bcba2e4",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "ce3584dd-8274-4546-b3b2-c467ed01c4f6",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "9c5bc487-2e2b-4569-b7ba-b33b6fb464df",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=Euro"
+        },
+        {
+          "id": "16da3b3e-b7dc-4664-a3a2-df304bfc51a0",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "3866ec8f-9f18-419b-a704-cc8ae1244489",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 75.3984 Euro"
+        }
+      ]
+    },
+    {
+      "id": "de8778c2-479b-4ee9-85a6-bf7d4dd6d0d2",
+      "name": "TC 4.2.6 - Shirt with Collar - No Long Sleeves, Euros",
+      "commands": [
+        {
+          "id": "9abdb888-095b-4c09-a788-08c7de840dd2",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7b242680-5cbc-4dc7-aa04-55860e9af377",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "31ebe535-f2be-4a88-8ca0-d0db54729cf2",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "69814a80-0685-4ccb-bfc4-b92fce047062",
+          "comment": "",
+          "command": "click",
+          "target": "id=collar",
+          "targets": [
+            [
+              "id=collar",
+              "id"
+            ],
+            [
+              "name=collar",
+              "name"
+            ],
+            [
+              "css=#collar",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "6ac8bdb2-7ce4-4f5e-9631-14b356045eef",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=Euro"
+        },
+        {
+          "id": "17fe176c-86d7-435a-bbe0-6839edc969d2",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "58737c2f-7647-4c32-b114-b5eae7f88290",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 77.1584 Euro"
+        }
+      ]
+    },
+    {
+      "id": "22a6cb65-56bf-4bb6-81bf-dd4e38a45cd7",
+      "name": "TC 4.2.7 - Shirt with Long Sleeves - No Collar, Euros",
+      "commands": [
+        {
+          "id": "aaf62c4d-7634-4313-87fa-cfb3b81b6166",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "bd9dd99b-a18d-42b5-8e28-3ddc2a1ce0c4",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "9b8ccfbe-9a21-4c61-97fb-9f9b54830d47",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "becb1dd7-a7a0-4791-85b8-884b414e6618",
+          "comment": "",
+          "command": "click",
+          "target": "id=sleeve",
+          "targets": [
+            [
+              "id=sleeve",
+              "id"
+            ],
+            [
+              "name=sleeve",
+              "name"
+            ],
+            [
+              "css=#sleeve",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "cfa62455-84a9-44ad-a40a-0af8a41f2267",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=Euro"
+        },
+        {
+          "id": "f7308472-cfda-4d41-aa41-b227495a3042",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "005b5e71-be41-414a-b987-30d5bbaf5cfb",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 79.7984 Euro"
+        }
+      ]
+    },
+    {
+      "id": "07d57238-855e-42b5-8f65-43fb98d85633",
+      "name": "TC 4.2.8 - Premium Shirt - Collar and Long Sleeves, Euros",
+      "commands": [
+        {
+          "id": "04fa2a15-934a-4b1f-9130-668c35c65cf5",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "241e3d7f-4240-45d6-b2b0-fddaf458dea3",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "fc7b9767-42d8-4244-9cc5-6a4de21a3629",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "28"
+        },
+        {
+          "id": "2e636ed9-4d7e-47f3-9e32-e09afb71e1d6",
+          "comment": "",
+          "command": "click",
+          "target": "id=collar",
+          "targets": [
+            [
+              "id=collar",
+              "id"
+            ],
+            [
+              "name=collar",
+              "name"
+            ],
+            [
+              "css=#collar",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "cfb8299f-4f3d-41c2-8060-e7d58c450ab7",
+          "comment": "",
+          "command": "click",
+          "target": "id=sleeve",
+          "targets": [
+            [
+              "id=sleeve",
+              "id"
+            ],
+            [
+              "name=sleeve",
+              "name"
+            ],
+            [
+              "css=#sleeve",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "749b793a-cc25-4db5-9ba3-e6b05c595802",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=Euro"
+        },
+        {
+          "id": "27e8b075-b61f-49c1-900c-9eb018c63eed",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d01d679d-317f-44cc-86aa-753722002b2f",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 81.55839999999999 Euro"
+        }
+      ]
+    },
+    {
+      "id": "5007fe35-a003-4975-a828-f3c831eba437",
+      "name": "TC 4.3.1 - Boundary Waist/Length - Zero Values (0, 0)",
+      "commands": [
+        {
+          "id": "77837b30-2725-4358-90f0-09e19935c55b",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c6f52511-f3cf-4dba-b022-23327f981d73",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "0"
+        },
+        {
+          "id": "481ff515-4a58-4692-af1c-340813590e0c",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "0"
+        },
+        {
+          "id": "8439a946-3d13-4ee8-b945-17c219b94090",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "a2722949-3eda-4f68-a854-80792703a44d",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "0bfcc156-0f8d-44a0-a321-2e3c5f96bb53",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 0.0 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "80494d73-e72c-4b43-8a8d-5e68099297eb",
+      "name": "TC 4.3.2 - Boundary Waist/Length - Large Values (500, 500)",
+      "commands": [
+        {
+          "id": "60cf7b7f-a740-4fe8-98f7-0e84788e9eed",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5e9d6a44-26a8-40de-b8a8-6f5d938e7043",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "500"
+        },
+        {
+          "id": "45735446-f4c0-46e3-b490-ce720d76f8b3",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "500"
+        },
+        {
+          "id": "7dd92b35-9770-4afe-ac6f-f47a90b7a653",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "ac93be0b-1ea6-4afd-af67-b45bbd178bc9",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "eccfc809-6a4f-48af-ad26-c0100b315bb9",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 22500.0 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "bd86116e-e579-4fe9-b829-85a696b74501",
+      "name": "TC 4.3.3 - Negative Waist/Length - Small Negative (-1, -1)",
+      "commands": [
+        {
+          "id": "fb7c83ae-ee28-4baf-9dbf-a114176979b2",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "bc6c1330-f91c-4f28-9ac5-1cce4c9b3fc3",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "-1"
+        },
+        {
+          "id": "b6f5bd65-5a9f-4d1e-b70a-909348881515",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "-1"
+        },
+        {
+          "id": "92e15d50-83b8-47cd-865d-9a445da2d33e",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "1f88407e-0d3b-4b75-8adf-c80575c6d744",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d8c9062d-4a2f-453b-8ab4-e2321f169c70",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 0.09 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "64095e6a-7162-4c81-bcf4-3bd57d0d3b48",
+      "name": "TC 4.3.4 - Negative Waist/Length - Large Negative (-9999, -9999)",
+      "commands": [
+        {
+          "id": "e007124c-e194-4685-a727-cbf47395d75b",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a97156d2-ab28-4209-a464-45e53350bb96",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "-9999"
+        },
+        {
+          "id": "797cd7fb-9def-487b-9a00-f53d61e8589d",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "-9999"
+        },
+        {
+          "id": "7f98a1e0-102a-41c6-921e-16d8693c0e64",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "b2d2e820-0992-4570-9fd1-dd2500b2fe7a",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "d52e27c8-3164-49b2-bd1b-8b168667d7c9",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Your price is 8998200.0 US Dollars"
+        }
+      ]
+    },
+    {
+      "id": "d3ef7b00-7511-4f98-a532-939a6fab2721",
+      "name": "TC 4.3.5 - Invalid Non-Numeric Waist (AAA, 2)",
+      "commands": [
+        {
+          "id": "afb05c1e-ce44-4dee-bdd0-0acffa43dace",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "760640a5-5c03-4971-8c0f-926418e4e6f3",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "AAA"
+        },
+        {
+          "id": "908c9d9e-1a82-4c95-b63c-3642302b0bd3",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "2"
+        },
+        {
+          "id": "bfef07ee-d326-4c9b-adb6-636b9ba24b17",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "f08b9474-e024-4418-b68c-0d1443ec6fe1",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "c30fc134-5321-4e90-beea-bd030ad1f892",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Waist : For input string: \"AAA\""
+        }
+      ]
+    },
+    {
+      "id": "8ce937bb-5191-4c77-bd6d-30ee02c622bb",
+      "name": "TC 4.3.6 - Invalid Non-Numeric Length (34, BBBBW)",
+      "commands": [
+        {
+          "id": "7d5112a0-89c9-47e7-92df-028fccef5391",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0c75b860-5996-40a0-8cf8-cfa3ca3e5968",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "34"
+        },
+        {
+          "id": "6656f2a3-2604-404f-859f-d554c5941c7d",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "BBBBW"
+        },
+        {
+          "id": "1711d7c7-bd34-4761-a823-2495e70e9a8b",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "e633bec7-da73-4575-bd6d-685536d408cc",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "3fabe422-6b22-4dc9-b589-b5824478fb2e",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Neck : For input string: \"BBBBW\""
+        }
+      ]
+    },
+    {
+      "id": "78354dd8-dc99-4f12-bb7f-fe92f77de2ca",
+      "name": "TC 4.3.7 - Symbols and Special Characters (%&@, &^%)",
+      "commands": [
+        {
+          "id": "11be240e-5b34-437c-8e9d-c1515e43f00f",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "95475d79-0da2-4998-a225-df8961463453",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "%&@"
+        },
+        {
+          "id": "9bafb69d-beb4-4f54-b7a9-58c75477a58a",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "&^%"
+        },
+        {
+          "id": "83a18e60-58db-4d2c-ac8a-2d43c36f78f0",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "9ce178a2-5b38-4172-a853-2d574db5a886",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "3a5e5d9a-0cf4-4bbb-bd36-347432607d03",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Neck : For input string: \"&^%\""
+        }
+      ]
+    },
+    {
+      "id": "546ad196-3f11-4daf-a998-22901c78a395",
+      "name": "TC 4.3.8 - Extremely Long Input Strings",
+      "commands": [
+        {
+          "id": "7afbde87-0694-41ba-873f-3c2ce66df414",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "be52bd31-0175-4ff4-a8f2-cd7797fd2d2d",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "UUUU123456780KMSWKWE383939m9929292923d44455EENE"
+        },
+        {
+          "id": "28af0766-1b11-46c3-a1f5-c373a9f6b0fe",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "999999999999"
+        },
+        {
+          "id": "c33e0a7d-0d52-4268-880b-0c10a82c182a",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "38b6a6ae-83d2-49d9-b8bc-aa3a21d822cd",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "8ebe8a8e-a7dd-4e40-8a67-e3a23b10356a",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Neck : For input string: \"999999999999\""
+        }
+      ]
+    },
+    {
+      "id": "a301d052-c4b3-4041-a534-3b084c22e6f9",
+      "name": "TC 4.3.9 - Blank Waist and Length",
+      "commands": [
+        {
+          "id": "000a5878-0d34-4a41-8503-d1533a59c704",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "bc6a1b5f-38b0-4293-ba63-05b1a8f63941",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "0e958bc6-4e4f-4ef5-81f3-7dea4c886916",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "16de5319-6a1f-4c46-ae31-a6fc7ff1a507",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "7d588097-a49f-4442-8900-f1dd921bdc6d",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "15206e51-8483-497a-ac76-324f06a83f78",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Neck : For input string: \"\""
+        }
+      ]
+    },
+    {
+      "id": "dc326546-db9a-427f-a94c-09919971c8f9",
+      "name": "TC 4.3.10 - Blank Waist Only (Length = 32)",
+      "commands": [
+        {
+          "id": "99f7c5f1-320d-4d7a-98e8-70a4d1fbead2",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f826fb07-9abf-4185-a819-262c4d1b7fd4",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "e029ccb4-2993-4744-9de6-02beb536af4f",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": "32"
+        },
+        {
+          "id": "fd8dc9f6-be62-4d30-a3e6-003224539ede",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "624b6cea-b4f4-4c67-993f-68b40a1b9914",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "69c2a23c-aeb8-4acd-9824-a184f92019bf",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Waist : For input string: \"\""
+        }
+      ]
+    },
+    {
+      "id": "737d1ad1-21cb-4775-9b80-97a24c367174",
+      "name": "TC 4.3.11 - Blank Length Only (Waist = 32)",
+      "commands": [
+        {
+          "id": "88efe074-15c4-442d-b18c-c0a08093f808",
+          "comment": "",
+          "command": "open",
+          "target": "/order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9a97a4d8-5147-4af9-b047-f91e674b45ab",
+          "comment": "",
+          "command": "type",
+          "target": "id=waist",
+          "targets": [
+            [
+              "id=waist",
+              "id"
+            ],
+            [
+              "name=waist",
+              "name"
+            ],
+            [
+              "css=#waist",
+              "css:finder"
+            ]
+          ],
+          "value": "32"
+        },
+        {
+          "id": "ab4ad28c-9b0e-438e-b814-2510fe0fc124",
+          "comment": "",
+          "command": "type",
+          "target": "id=neck",
+          "targets": [
+            [
+              "id=neck",
+              "id"
+            ],
+            [
+              "name=neck",
+              "name"
+            ],
+            [
+              "css=#neck",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "98ff1d1b-6104-4a50-bc9c-6113a2b282f5",
+          "comment": "",
+          "command": "select",
+          "target": "name=currency",
+          "targets": [
+            [
+              "name=currency",
+              "name"
+            ],
+            [
+              "css=select[name='currency']",
+              "css:finder"
+            ]
+          ],
+          "value": "label=US Dollars"
+        },
+        {
+          "id": "712a5117-90d9-4770-952c-56086a452305",
+          "comment": "",
+          "command": "click",
+          "target": "css=input[type=submit]",
+          "targets": [
+            [
+              "css=input[type=submit]",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@type='submit']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "9552e375-3370-47eb-b1ca-472921e93151",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=p",
+          "targets": [
+            [
+              "css=p",
+              "css:finder"
+            ],
+            [
+              "xpath=(//p)[1]",
+              "xpath:position"
+            ]
+          ],
+          "value": "Neck : For input string: \"\""
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "32b4aaee-32d3-4844-99c9-500b140b2e25",
+      "name": "ShirtPricerEx2 Function Test Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "d12f5023-e2fe-4fcc-bb45-a4ea99c3add5",
+        "3edef8e9-66c8-4c50-bd67-eca86b435b31",
+        "dc56d488-be23-43ce-a474-29c16dca64d3",
+        "f287ebb2-2e25-4b92-bf70-d765362ecf96",
+        "e7ac42d4-cf5a-48f9-8fa3-3cc6d85e3863",
+        "de8778c2-479b-4ee9-85a6-bf7d4dd6d0d2",
+        "22a6cb65-56bf-4bb6-81bf-dd4e38a45cd7",
+        "07d57238-855e-42b5-8f65-43fb98d85633"
+      ]
+    },
+    {
+      "id": "4cdca6d3-52eb-4dae-b87d-8bf29283deba",
+      "name": "ShirtPricerEx2 Boundary & Misuse Test Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "5007fe35-a003-4975-a828-f3c831eba437",
+        "80494d73-e72c-4b43-8a8d-5e68099297eb",
+        "bd86116e-e579-4fe9-b829-85a696b74501",
+        "64095e6a-7162-4c81-bcf4-3bd57d0d3b48",
+        "d3ef7b00-7511-4f98-a532-939a6fab2721",
+        "8ce937bb-5191-4c77-bd6d-30ee02c622bb",
+        "78354dd8-dc99-4f12-bb7f-fe92f77de2ca",
+        "546ad196-3f11-4daf-a998-22901c78a395",
+        "a301d052-c4b3-4041-a534-3b084c22e6f9",
+        "dc326546-db9a-427f-a94c-09919971c8f9",
+        "737d1ad1-21cb-4775-9b80-97a24c367174"
+      ]
+    }
+  ],
+  "urls": [
+    "http://localhost:8080/"
+  ],
+  "plugins": []
+}
